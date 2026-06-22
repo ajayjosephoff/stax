@@ -1,0 +1,38 @@
+const Images = {
+  main: {
+    profile: require('../assets/images/main/profilePic.png'),
+    friends: require('../assets/images/main/friends.png'),
+    plus: require('../assets/images/main/plus.png'),
+    like: require('../assets/images/main/like.png'),
+    comment: require('../assets/images/main/comment.png'),
+    unlike: require('../assets/images/main/unLike.png'),
+    menu: require('../assets/images/main/menu.png'),
+    save: require('../assets/images/main/save.png'),
+    home: require('../assets/images/main/home.png'),
+    homeS: require('../assets/images/main/homeS.png'),
+    discover: require('../assets/images/main/discover.png'),
+    discoverS: require('../assets/images/main/discoverS.png'),
+    alert: require('../assets/images/main/alert.png'),
+    alertS: require('../assets/images/main/alertS.png'),
+    profiles: require('../assets/images/main/profile.png'),
+    profilesS: require('../assets/images/main/profileS.png'),
+    create: require('../assets/images/main/create.png'),
+    cam: require('../assets/images/main/cam.png'),
+    send: require('../assets/images/main/send.png'),
+    follow: require('../assets/images/main/follow.png'),
+    profileAvatar: require('../assets/images/main/ProfileAvatar.png'),
+  },
+  onboarding: {
+    Img1: require('../assets/images/onboarding/Image1.png'),
+    Img2: require('../assets/images/onboarding/Image2.png'),
+    Img3: require('../assets/images/onboarding/Image3.png'),
+  },
+  icons: {
+    back: require('../assets/images/icons/back.png'),
+    lock: require('../assets/images/icons/lock.png'),
+    success: require('../assets/images/icons/success.png'),
+    error: require('../assets/images/icons/error.png'),
+    info: require('../assets/images/icons/info.png'),
+  },
+};
+export default Images;
